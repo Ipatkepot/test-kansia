@@ -123,7 +123,7 @@
 <style>
     /* Bikin input focus warnanya kuning biar senada sama tombol */
     .form-control:focus, .form-select:focus {
-        border-color: #ffab00;
+        border-color: #df990f;
         box-shadow: 0 0 0 0.25rem rgba(255, 171, 0, 0.25);
     }
     .rounded-pill { border-radius: 50rem !important; }
